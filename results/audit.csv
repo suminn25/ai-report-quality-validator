@@ -1,0 +1,8 @@
+﻿metric,source,report,status
+total,100,100,match
+positive,65,68,mismatch
+positive_pct,65.0,68.0,mismatch
+negative,25,25,match
+negative_pct,25.0,25.0,match
+neutral,10,7,mismatch
+neutral_pct,10.0,7.0,mismatch

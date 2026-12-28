@@ -1,0 +1,9 @@
+{
+  "total": 100,
+  "positive": 68,
+  "negative": 25,
+  "neutral": 7,
+  "positive_pct": 68.0,
+  "negative_pct": 25.0,
+  "neutral_pct": 7.0
+}
